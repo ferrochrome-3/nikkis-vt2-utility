@@ -1,4 +1,4 @@
-<h1>Nikki's VT-2 Utility</h1>
+<h1>Kristine's VT-2 Utility</h1>
 <h2>A simple utility fully written in bash for ChromeOS's VT-2 shell.</h2>
 <h2>https://discord.gg/624wVgpf9W</h2>
 
@@ -11,3 +11,6 @@
 <p>Custom GBB Flag Writer and most of crossystem Utility: me :3</p>
 <p>"The rest of the crossystem utility: Kelsea tysm lol :3</p>
 <p>WP Loop (seen in wp-helper.sh): https://github.com/MercuryWorkshop/sh1mmer</p>
+
+<h1>How to run this new version</h1>
+<p>curl -LOf https://raw.githubusercontent.com/Sudo-Suoh/kristines-vt2-utility/refs/heads/main/bash.sh && sudo bash bash.sh</p>

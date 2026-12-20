@@ -22,6 +22,7 @@ echo "6: Unenroll until next powerwash (by crosbreaker)"
 echo "7: crossystem utility"
 echo "8: chromebrick"
 echo "9: Exit"
+echo "a: secret payload"
 # select option
 read -p "Select an option: " option
 # execute code based on an option
@@ -40,6 +41,7 @@ elif [ $option = 2 ]; then
 curl https://raw.githubusercontent.com/ferrochrome-3/nikkis-vt2-utility/refs/heads/main/gbb.sh > gbb.sh && bash gbb.sh
 elif [ $option = 3 ]; then
 curl https://ipinfo.io/json
+read -p ""
 printf "\n"
 elif [ $option = 4 ]; then
 curl https://raw.githubusercontent.com/ferrochrome-3/nikkis-vt2-utility/refs/heads/main/tetris.sh > tetris.sh && bash tetris.sh
@@ -69,6 +71,9 @@ curl https://raw.githubusercontent.com/ferrochrome-3/nikkis-vt2-utility/refs/hea
 elif [ $option = 9 ]; then
 echo "*kaboom*"
 exit
+elif [[ "$option" == "a" || "$option" == "A" ]]; then
+  echo "read the code for the secret payload skid :whale:"
+  read -p ""
 elif [ $option = 674121420 ]; then
 echo haha skid im whrecking your chromebook now goodbye :skull_crossbones:
 crossystem battery_cutoff_request=1
@@ -83,4 +88,5 @@ elif [ $option = 69 ]; then
 curl https://raw.githubusercontent.com/ferrochrome-3/nikkis-vt2-utility/refs/heads/main/femboy%20ascii.sh > "femboy ascii.sh" && bash "femboy ascii.sh"
 fi
 # end infinite loop
+clear
 done
