@@ -1,5 +1,5 @@
 #!/bin/bash
-# Created by Nikki
+# Created by Kristine
 # Owner of Ferrochrome
 # https://discord.gg/624wVgpf9W
 
