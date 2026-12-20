@@ -13,4 +13,4 @@
 <p>WP Loop (seen in wp-helper.sh): https://github.com/MercuryWorkshop/sh1mmer</p>
 
 <h1>How to run this new version</h1>
-<p>curl -LOf https://raw.githubusercontent.com/Sudo-Suoh/kristines-vt2-utility/refs/heads/main/bash.sh && sudo bash bash.sh</p>
+``curl -LOf https://raw.githubusercontent.com/Sudo-Suoh/kristines-vt2-utility/refs/heads/main/bash.sh && sudo bash bash.sh``
